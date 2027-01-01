@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 6,
-  "latestVersionName": "1.5",
+  "latestVersionCode": 7,
+  "latestVersionName": "1.6",
   "minVersionCode": 1,
   "forceUpdate": false,
   "apkUrl": "https://github.com/jiwoongo-jpg/foodie-map-relaese/releases/latest/download/korea-foodie-map.apk",
-  "notice": "• 업데이트 설치 안내에 ‘보안 설정 열기’ 바로가기를 추가했어요\n• 갤럭시 ‘보안 위험 자동 차단’이 켜져 있으면 보안 설정으로 바로 이동해 잠시 끌 수 있어요"
+  "notice": "• 방송 4개 프로그램(먹을텐데·또간집·백반기행·전현무계획) 광주·부산 편을 다시 조사해 광주 19곳·부산 47곳을 새로 담았어요 (광주 47곳 · 부산 84곳 · 총 131곳)\n• 이제 맛집 데이터는 앱을 다시 설치하지 않아도 자동으로 업데이트돼요\n• 내 수첩의 ‘맛집 데이터 새로고침’으로 바로 최신 데이터를 받을 수 있어요"
 }

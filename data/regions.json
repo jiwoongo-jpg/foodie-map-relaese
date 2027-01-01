@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "updatedAt": "2027-01-01",
+  "regions": [
+    {
+      "id": "seoul",
+      "name": "서울특별시",
+      "shortName": "서울",
+      "lat": 37.5665,
+      "lng": 126.978,
+      "zoom": 11,
+      "status": "planned",
+      "file": "regions/seoul.json",
+      "count": 0
+    },
+    {
+      "id": "busan",
+      "name": "부산광역시",
+      "shortName": "부산",
+      "lat": 35.1796,
+      "lng": 129.0756,
+      "zoom": 11,
+      "status": "active",
+      "file": "regions/busan.json",
+      "count": 84
+    },
+    {
+      "id": "daegu",
+      "name": "대구광역시",
+      "shortName": "대구",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "zoom": 11,
+      "status": "planned",
+      "file": "regions/daegu.json",
+      "count": 0
+    },
+    {
+      "id": "incheon",
+      "name": "인천광역시",
+      "shortName": "인천",
+      "lat": 37.4563,
+      "lng": 126.7052,
+      "zoom": 11,
+      "status": "planned",
+      "file": "regions/incheon.json",
+      "count": 0
+    },
+    {
+      "id": "gwangju",
+      "name": "광주광역시",
+      "shortName": "광주",
+      "lat": 35.1595,
+      "lng": 126.8526,
+      "zoom": 11,
+      "status": "active",
+      "file": "regions/gwangju.json",
+      "count": 47
+    },
+    {
+      "id": "daejeon",
+      "name": "대전광역시",
+      "shortName": "대전",
+      "lat": 36.3504,
+      "lng": 127.3845,
+      "zoom": 11,
+      "status": "planned",
+      "file": "regions/daejeon.json",
+      "count": 0
+    },
+    {
+      "id": "ulsan",
+      "name": "울산광역시",
+      "shortName": "울산",
+      "lat": 35.5384,
+      "lng": 129.3114,
+      "zoom": 11,
+      "status": "planned",
+      "file": "regions/ulsan.json",
+      "count": 0
+    },
+    {
+      "id": "sejong",
+      "name": "세종특별자치시",
+      "shortName": "세종",
+      "lat": 36.48,
+      "lng": 127.289,
+      "zoom": 12,
+      "status": "planned",
+      "file": "regions/sejong.json",
+      "count": 0
+    },
+    {
+      "id": "gyeonggi",
+      "name": "경기도",
+      "shortName": "경기",
+      "lat": 37.4138,
+      "lng": 127.5183,
+      "zoom": 10,
+      "status": "planned",
+      "file": "regions/gyeonggi.json",
+      "count": 0
+    },
+    {
+      "id": "gangwon",
+      "name": "강원특별자치도",
+      "shortName": "강원",
+      "lat": 37.8228,
+      "lng": 128.1555,
+      "zoom": 10,
+      "status": "planned",
+      "file": "regions/gangwon.json",
+      "count": 0
+    },
+    {
+      "id": "chungbuk",
+      "name": "충청북도",
+      "shortName": "충북",
+      "lat": 36.6357,
+      "lng": 127.4917,
+      "zoom": 10,
+      "status": "planned",
+      "file": "regions/chungbuk.json",
+      "count": 0
+    },
+    {
+      "id": "chungnam",
+      "name": "충청남도",
+      "shortName": "충남",
+      "lat": 36.5184,
+      "lng": 126.8,
+      "zoom": 10,
+      "status": "planned",
+      "file": "regions/chungnam.json",
+      "count": 0
+    },
+    {
+      "id": "jeonbuk",
+      "name": "전북특별자치도",
+      "shortName": "전북",
+      "lat": 35.7175,
+      "lng": 127.153,
+      "zoom": 10,
+      "status": "planned",
+      "file": "regions/jeonbuk.json",
+      "count": 0
+    },
+    {
+      "id": "jeonnam",
+      "name": "전라남도",
+      "shortName": "전남",
+      "lat": 34.8679,
+      "lng": 126.991,
+      "zoom": 10,
+      "status": "planned",
+      "file": "regions/jeonnam.json",
+      "count": 0
+    },
+    {
+      "id": "gyeongbuk",
+      "name": "경상북도",
+      "shortName": "경북",
+      "lat": 36.4919,
+      "lng": 128.8889,
+      "zoom": 10,
+      "status": "planned",
+      "file": "regions/gyeongbuk.json",
+      "count": 0
+    },
+    {
+      "id": "gyeongnam",
+      "name": "경상남도",
+      "shortName": "경남",
+      "lat": 35.4606,
+      "lng": 128.2132,
+      "zoom": 10,
+      "status": "planned",
+      "file": "regions/gyeongnam.json",
+      "count": 0
+    },
+    {
+      "id": "jeju",
+      "name": "제주특별자치도",
+      "shortName": "제주",
+      "lat": 33.4996,
+      "lng": 126.5312,
+      "zoom": 11,
+      "status": "planned",
+      "file": "regions/jeju.json",
+      "count": 0
+    }
+  ]
+}

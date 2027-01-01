@@ -1,0 +1,19 @@
+{
+  "dataVersion": 1,
+  "updatedAt": "2027-01-01",
+  "totalCount": 131,
+  "files": {
+    "regions.json": {
+      "sha256": "8dd4a35d187f416376b1b740e60f9ce155198993f3cc28548ae570bf1e833742",
+      "count": 17
+    },
+    "busan.json": {
+      "sha256": "39a536813ad364856c5b066608d04abdc0606b8e6c6a6c51d7959b301cdaad3a",
+      "count": 84
+    },
+    "gwangju.json": {
+      "sha256": "75401f197f8b639129b5ecf04e4f3ee948f552171355684d00967bb2460d4928",
+      "count": 47
+    }
+  }
+}
