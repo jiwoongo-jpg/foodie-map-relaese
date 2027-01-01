@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 4,
-  "latestVersionName": "1.3",
+  "latestVersionCode": 5,
+  "latestVersionName": "1.4",
   "minVersionCode": 1,
   "forceUpdate": false,
   "apkUrl": "https://github.com/jiwoongo-jpg/foodie-map-relaese/releases/latest/download/korea-foodie-map.apk",
-  "notice": "• 전용 지도 인증 키를 적용해 지도가 바로 열려요\n• 안정성을 개선했어요"
+  "notice": "• 지도에 가게 이름과 색상 구분 핀으로 더 한눈에 보이게 바꿨어요\n• 전현무계획 광주·부산 검증 맛집을 대폭 추가했어요"
 }
