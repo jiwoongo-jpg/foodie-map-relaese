@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 7,
-  "latestVersionName": "1.6",
+  "latestVersionCode": 8,
+  "latestVersionName": "1.7",
   "minVersionCode": 1,
   "forceUpdate": false,
   "apkUrl": "https://github.com/jiwoongo-jpg/foodie-map-relaese/releases/latest/download/korea-foodie-map.apk",
-  "notice": "• 방송 4개 프로그램(먹을텐데·또간집·백반기행·전현무계획) 광주·부산 편을 다시 조사해 광주 19곳·부산 47곳을 새로 담았어요 (광주 47곳 · 부산 84곳 · 총 131곳)\n• 이제 맛집 데이터는 앱을 다시 설치하지 않아도 자동으로 업데이트돼요\n• 내 수첩의 ‘맛집 데이터 새로고침’으로 바로 최신 데이터를 받을 수 있어요"
+  "notice": "• 방송·선정 배지가 심벌 로고로 바뀌었어요 (백년가게 ㅅㅅ · 전현무계획 · 백반기행 · 먹을텐데 · 또간집)\n• 지도 화면 ＋ 버튼으로 방금 먹은 맛집을 다녀옴·별점·메모·사진까지 한 번에 남길 수 있어요\n• 가게 상세 맨 위에 내 사진이 크게 보이고, 방영 장면 보기로 방송에 나온 장면을 바로 찾아볼 수 있어요\n• 전남 45곳 · 전북 31곳을 새로 담아 총 207곳(부산 84 · 광주 47 · 전남 45 · 전북 31)을 만나 볼 수 있어요"
 }
