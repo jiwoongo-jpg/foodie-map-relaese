@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2027-01-01",
+  "version": 2,
+  "updatedAt": "2027-01-02",
   "regions": [
     {
       "id": "seoul",
@@ -138,23 +138,23 @@
       "id": "jeonbuk",
       "name": "전북특별자치도",
       "shortName": "전북",
-      "lat": 35.7175,
-      "lng": 127.153,
+      "lat": 35.95,
+      "lng": 127.55,
       "zoom": 10,
-      "status": "planned",
+      "status": "active",
       "file": "regions/jeonbuk.json",
-      "count": 0
+      "count": 31
     },
     {
       "id": "jeonnam",
       "name": "전라남도",
       "shortName": "전남",
-      "lat": 34.8679,
-      "lng": 126.991,
+      "lat": 34.55,
+      "lng": 127.25,
       "zoom": 10,
-      "status": "planned",
+      "status": "active",
       "file": "regions/jeonnam.json",
-      "count": 0
+      "count": 45
     },
     {
       "id": "gyeongbuk",

@@ -1,10 +1,10 @@
 {
-  "dataVersion": 1,
-  "updatedAt": "2027-01-01",
-  "totalCount": 131,
+  "dataVersion": 2,
+  "updatedAt": "2027-01-02",
+  "totalCount": 207,
   "files": {
     "regions.json": {
-      "sha256": "8dd4a35d187f416376b1b740e60f9ce155198993f3cc28548ae570bf1e833742",
+      "sha256": "5a46c2534bd8d5304ee280629f8368111122c5261ab99888ec0834248e2b53cd",
       "count": 17
     },
     "busan.json": {
@@ -14,6 +14,14 @@
     "gwangju.json": {
       "sha256": "75401f197f8b639129b5ecf04e4f3ee948f552171355684d00967bb2460d4928",
       "count": 47
+    },
+    "jeonbuk.json": {
+      "sha256": "005fba51ae698c0b310a11db760fba2c4ec68a5cbeb189921e96aedd4c320f11",
+      "count": 31
+    },
+    "jeonnam.json": {
+      "sha256": "661dd64fc60a8218703db8d2da1fd6de99dbd87f4c8a075a0fc259614dc09f26",
+      "count": 45
     }
   }
 }
